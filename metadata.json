@@ -1,0 +1,5 @@
+{
+  "name": "LocalCast",
+  "description": "A local session text broadcasting app. Create a secure session, share the password, and broadcast messages to connected devices. Features AI-assisted message composition.",
+  "requestFramePermissions": []
+}
